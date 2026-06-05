@@ -3,5 +3,6 @@
     <suite-files>
         <suite-file path="loginTests.xml"/>
         <suite-file path="inputsTests.xml"/>
+        <suite-file path="forgorPasswordTests.xml"/>
     </suite-files>
 </suite>

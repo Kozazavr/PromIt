@@ -7,6 +7,7 @@ import pages.ForgotPasswordPage;
 public class ForgotPasswordSteps {
     private ForgotPasswordPage forgotPasswordPage;
 
+
     public ForgotPasswordSteps(WebDriver driver) {
         this.forgotPasswordPage = new ForgotPasswordPage(driver);
     }
@@ -22,4 +23,9 @@ public class ForgotPasswordSteps {
         forgotPasswordPage.clickRetrievePassword();
         return forgotPasswordPage.getTextWithInvalidEmail();
     }
+
+    public void cleanInput() {
+        forgotPasswordPage.cleanInputPassword();
+    }
+
 }

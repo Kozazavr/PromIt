@@ -10,9 +10,9 @@ public class ForgotPasswordPage extends BasePage {
     }
 
     private final By email = By.id("email");
-    private final By buttonRetrievePassword = By.xpath("//*[text()='Retrieve password']");
+    public final By buttonRetrievePassword = By.xpath("//button[contains(text(), 'Retrieve')]");
     private final By textInvalidEmail = By.className("invalid-feedback");
-    private final By textValidEmail = By.cssSelector("#confirmation-alert > p");
+    private final By textValidEmail = By.xpath("//*[contains(text(), 'has been sent to you which explains')]");
 
     public void enterEmail(String value) {
         type(email, value);
@@ -28,6 +28,9 @@ public class ForgotPasswordPage extends BasePage {
 
     public String getTextWithValidEmail() {
         return getText(textValidEmail);
+    }
+    public void cleanInputPassword() {
+        cleanInput(email);
     }
 
 }
